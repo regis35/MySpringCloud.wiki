@@ -10,3 +10,27 @@ Ajouter les lignes suivantes dans le hosts :
 
 ## Service de registation (Eureka)
 
+Registry n°1 -> [http://eureka1:8761](http://eureka1:8761)
+
+Registry n°2 -> [http://eureka1:8762](http://eureka1:8762)
+
+## Service A
+
+Service A -> [http://localhost:8081/info](http://localhost:8081/info)
+
+Service A -> [http://localhost:8082/info](http://localhost:8082/info)
+
+Service A -> [http://localhost:8083/info](http://localhost:8083/info)
+
+
+## Service B
+
+Service B -> [http://localhost:8100/info](http://localhost:8100/info)
+
+Expose les resources : 
+* [http://localhost:8100/servicesA](http://localhost:8100/servicesA) -> donne la liste de toutes les instances de service A
+* [http://localhost:8100/serviceA](http://localhost:8100/serviceA) -> appel le service A (loadBalancing)
+
+* [http://localhost:8100/myVar](http://localhost:8100/myVar) -> affiche la variable myVarInGit qui est contenu dans gitHub
+
+
