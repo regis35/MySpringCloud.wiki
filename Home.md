@@ -40,3 +40,7 @@ Récupérer pour le service B la variable `myVarInGit` contenu dans le repo de g
 
 * [http://localhost:8888/ServiceB/default](http://localhost:8888/ServiceB/default) pointe sur le fichier [ServiceB.properties](https://github.com/regis35/MySpringCloud/blob/master/ServiceB.properties)
 * [http://localhost:8888/ServiceB/test](http://localhost:8888/ServiceB/test) pointe sur le fichier [ServiceB-test.properties](https://github.com/regis35/MySpringCloud/blob/master/ServiceB-test.properties)
+
+## Service Gateway
+
+
