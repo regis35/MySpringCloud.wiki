@@ -43,4 +43,13 @@ Récupérer pour le service B la variable `myVarInGit` contenu dans le repo de g
 
 ## Service Gateway
 
+La gateway expose les uri suivantes : 
+* [http://localhost/servicea/info](http://localhost/servicea/info)
+* [http://eureka1](http://eureka1:8761)
+* [http://eureka2](http://eureka2:8762)
+
+
+
+
+
 
