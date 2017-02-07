@@ -34,3 +34,9 @@ Expose les resources :
 * [http://localhost:8100/myVar](http://localhost:8100/myVar) -> affiche la variable myVarInGit qui est contenu dans gitHub
 
 
+## Service Config
+
+Récupérer pour le service B la variable `myVarInGit` contenu dans le repo de gitHub : [MySpringCloud](https://github.com/regis35/MySpringCloud)
+
+[http://localhost:8888/ServiceB/default](http://localhost:8888/ServiceB/default) pointe sur le fichier [ServiceB.properties](https://github.com/regis35/MySpringCloud/blob/master/ServiceB.properties)
+[http://localhost:8888/ServiceB/test](http://localhost:8888/ServiceB/test)
