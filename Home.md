@@ -50,6 +50,6 @@ La gateway expose les uri suivantes :
 
 
 
-
+![test](https://github.com/regis35/MySpringCloud/blob/master/MyMicroservicesPlatform/wiki/1-freepik.jpg)
 
 
