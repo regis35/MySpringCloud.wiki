@@ -16,11 +16,11 @@ Registry n°2 -> [http://eureka1:8762](http://eureka1:8762)
 
 ## Service A
 
-Service A -> [http://localhost:8081/info](http://localhost:8081/info)
+Service A (instance n°1) -> [http://localhost:8081/info](http://localhost:8081/info)
 
-Service A -> [http://localhost:8082/info](http://localhost:8082/info)
+Service A (instance n°2) -> [http://localhost:8082/info](http://localhost:8082/info)
 
-Service A -> [http://localhost:8083/info](http://localhost:8083/info)
+Service A (instance n°3) -> [http://localhost:8083/info](http://localhost:8083/info)
 
 
 ## Service B
